@@ -1,0 +1,280 @@
+.post-card {
+  background: white;
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.3s ease;
+}
+
+.post-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.post-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.post-author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: inherit;
+}
+
+.post-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.post-author-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.post-author-name {
+  font-weight: 600;
+  font-size: 15px;
+  color: #1f2937;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.verified-badge {
+  color: #3b82f6;
+  font-size: 14px;
+}
+
+.post-author-username {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.post-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.post-actions-author {
+  display: flex;
+  gap: 4px;
+}
+
+.post-edit-btn,
+.post-delete-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  padding: 4px 8px;
+  opacity: 0.6;
+  transition: all 0.2s ease;
+  border-radius: 6px;
+}
+
+.post-edit-btn:hover,
+.post-delete-btn:hover {
+  opacity: 1;
+  background-color: #f3f4f6;
+}
+
+.post-edit-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.post-edit-textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 15px;
+  resize: vertical;
+}
+
+.post-edit-textarea:focus {
+  outline: 2px solid #6366f1;
+  border-color: transparent;
+}
+
+.post-edit-char-count {
+  font-size: 12px;
+  color: #6b7280;
+  text-align: right;
+  margin-top: -8px;
+}
+
+.post-edit-media {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.post-edit-media-label {
+  font-size: 14px;
+  color: #6366f1;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.post-edit-media-input {
+  display: none;
+}
+
+.post-edit-media-name {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.post-edit-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.post-edit-cancel-btn {
+  padding: 8px 16px;
+  border: 1px solid #e5e7eb;
+  background: white;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.post-edit-save-btn {
+  padding: 8px 16px;
+  background: #6366f1;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.post-edit-save-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.post-delete-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  padding: 4px 8px;
+  opacity: 0.6;
+  transition: opacity 0.2s ease;
+}
+
+.post-delete-btn:hover {
+  opacity: 1;
+}
+
+.post-delete-btn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.post-content {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #1f2937;
+  margin-bottom: 12px;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+.post-media {
+  margin: 12px 0;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.post-media img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.post-actions {
+  display: flex;
+  gap: 16px;
+  padding-top: 12px;
+  border-top: 1px solid #f3f4f6;
+}
+
+.post-action-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 6px 12px;
+  border-radius: 20px;
+  transition: background-color 0.2s ease;
+  font-size: 14px;
+}
+
+.post-action-btn:hover {
+  background-color: #f3f4f6;
+}
+
+.post-action-btn.liked .action-icon {
+  animation: like-bounce 0.3s ease;
+}
+
+@keyframes like-bounce {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.2);
+  }
+}
+
+.action-icon {
+  font-size: 18px;
+}
+
+.action-count {
+  color: #6b7280;
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .post-card {
+    padding: 16px;
+  }
+
+  .post-avatar {
+    width: 40px;
+    height: 40px;
+  }
+
+  .post-author-name {
+    font-size: 14px;
+  }
+
+  .post-author-username {
+    font-size: 13px;
+  }
+
+  .post-content {
+    font-size: 14px;
+  }
+}
